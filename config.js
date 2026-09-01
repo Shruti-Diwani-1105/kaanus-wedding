@@ -53,15 +53,7 @@ const WEDDING_CONFIG = {
       address: "Rameshwar, Nakhatrana, Kutch, Gujarat",
       mapLink: "https://maps.google.com"
     },
-    {
-      title: "Dandiya",
-      icon: "images/dandiya.png",
-      date: "23-11-2026",
-      time: "08:00 PM onwards",
-      venue: "Shree Chaitanya Swarup Ashram",
-      address: "Rameshwar, Nakhatrana, Kutch, Gujarat",
-      mapLink: "https://maps.google.com"
-    },
+
     {
       title: "Hastmelap",
       icon: "images/hastmelap.png",
