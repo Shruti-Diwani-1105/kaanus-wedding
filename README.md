@@ -2,6 +2,8 @@
 
 A responsive, single-page wedding invitation website for **Henshi & Dhrumil** (November 24, 2026), built with HTML, CSS, and vanilla JavaScript and configured via `config.js`.
 
+**Live Site:** [https://kaanus-wedding.vercel.app/](https://kaanus-wedding.vercel.app/)
+
 ## Features
 
 - **Splash Screen Intro**: Interactive welcome overlay that reveals the invitation and starts background instrumental music (`music/instrumental.mp3`).
